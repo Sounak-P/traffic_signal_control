@@ -1,0 +1,812 @@
+=== COMPREHENSIVE TRAFFIC ANALYSIS SESSION ===
+Session started: 2025-07-16 01:20:39
+Output log file: c:\TCS\traffic_signal_control\results\junction_analysis\comprehensive_analysis_log_20250716_012039.txt
+Random seed: 42
+Note: All terminal output is being saved to the log file above
+================================================================================
+Starting junction analysis with 1 episodes...
+
+=== Step 1: Running Baseline Analysis ===
+
+=== Running Baseline (Static Control) with Junction Analysis ===
+Episodes: 1
+Initialized mapping for 37 junctions
+Junction 112399403: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction 11240066167: 2 lanes, Theoretical: 4800 veh/h, Practical: 2079 veh/h
+Junction 30237705: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction 30243213: 5 lanes, Theoretical: 12000 veh/h, Practical: 5198 veh/h
+Junction 30243251: 5 lanes, Theoretical: 12000 veh/h, Practical: 5198 veh/h
+Junction 30243323: 8 lanes, Theoretical: 19200 veh/h, Practical: 8317 veh/h
+Junction 30247434: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction 8202965605: 1 lanes, Theoretical: 2400 veh/h, Practical: 1040 veh/h
+Junction GS_1282870796: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction GS_26057125: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction GS_26057131: 11 lanes, Theoretical: 26400 veh/h, Practical: 11436 veh/h
+Junction GS_26057304: 9 lanes, Theoretical: 21600 veh/h, Practical: 9357 veh/h
+Junction GS_26057341: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_26057342: 7 lanes, Theoretical: 16800 veh/h, Practical: 7278 veh/h
+Junction GS_30227495: 2 lanes, Theoretical: 4800 veh/h, Practical: 2079 veh/h
+Junction GS_30242757: 7 lanes, Theoretical: 16800 veh/h, Practical: 7278 veh/h
+Junction GS_30242758: 5 lanes, Theoretical: 12000 veh/h, Practical: 5198 veh/h
+Junction GS_30242817: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_30242864: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_30243212: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction GS_30254228: 7 lanes, Theoretical: 16800 veh/h, Practical: 7278 veh/h
+Junction GS_344992884: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction GS_4719409243: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_71643550: 2 lanes, Theoretical: 4800 veh/h, Practical: 2079 veh/h
+Junction cluster_10763711618_2521199755_301572132: 3 lanes, Theoretical: 7200 veh/h, Practical: 3119 veh/h
+Junction cluster_26057388_3314271794_4716376693_559764757: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction cluster_30243054_9274870888: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction joinedS_11466476297_1400448338_559765964: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction joinedS_1375310919_1382922538_2495598155_26057312_#3more: 37 lanes, Theoretical: 88800 veh/h, Practical: 38468 veh/h
+Junction joinedS_26057307_3218700096_559765962: 19 lanes, Theoretical: 45600 veh/h, Practical: 19754 veh/h
+Junction joinedS_26057389_559026424_559764759: 17 lanes, Theoretical: 40800 veh/h, Practical: 17675 veh/h
+Junction joinedS_30242816_3184350777: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction joinedS_30243053_442540235: 11 lanes, Theoretical: 26400 veh/h, Practical: 11436 veh/h
+Junction joinedS_30254225_559787230_559787231: 19 lanes, Theoretical: 45600 veh/h, Practical: 19754 veh/h
+Junction joinedS_30254350_559787232_7515360149: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction joinedS_3314271774_559026426: 13 lanes, Theoretical: 31200 veh/h, Practical: 13516 veh/h
+Junction joinedS_559765968_559765972: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Baseline Episode 1/1
+Baseline Episode 1 finished: 380 timesteps, Total reward: -556.08
+
+=== Baseline Results Summary ===
+Average reward: -556.08 ± 0.00
+Average episode length: 380.00 ± 0.00
+Results saved to: c:\TCS\traffic_signal_control\results\baseline_result_static_junction_conn0_ep1.csv
+Junction analysis visualization with capacity metrics saved to: c:\TCS\traffic_signal_control\results\junction_analysis\junction_analysis_baseline.png
+Detailed bottleneck analysis saved to: c:\TCS\traffic_signal_control\results\junction_analysis\bottleneck_analysis_baseline.png
+Performance summary saved to: c:\TCS\traffic_signal_control\results\junction_analysis\performance_summary_baseline.png
+Detailed capacity analysis saved to: c:\TCS\traffic_signal_control\results\junction_analysis\capacity_analysis_baseline.png
+
+================================================================================
+                       NETWORK CAPACITY ANALYSIS SUMMARY                        
+================================================================================
+
+=== Capacity Utilization Statistics ===
+Average practical utilization: 6.7%
+Maximum practical utilization: 34.2%
+Standard deviation: 6.9%
+
+=== Junction Distribution by Utilization Level ===
+Normal operation (<70%): 37 junctions (100.0%)
+High utilization (70-85%): 0 junctions (0.0%)
+Critical utilization (>85%): 0 junctions (0.0%)
+
+=== Efficiency Statistics ===
+Average throughput per lane: 70 veh/h/lane
+Maximum throughput per lane: 355 veh/h/lane
+Minimum throughput per lane: 2 veh/h/lane
+
+=== Network Capacity Summary ===
+Total theoretical capacity: 715,200 veh/h
+Total practical capacity: 309,825 veh/h
+Total network throughput: 18,009 veh/h
+Overall network utilization: 5.8%
+✅ Network capacity is adequate
+================================================================================
+
+=== Creating Simple Relationship Visualizations for Baseline ===
+Simple relationship visualization saved to: c:\TCS\traffic_signal_control\results\junction_analysis\simple_relationships_baseline.png
+
+================================================================================
+                          SIMPLE INSIGHTS FOR BASELINE                          
+================================================================================
+
+📊 BASIC STATISTICS:
+   Total Junctions Analyzed: 37
+   Average Cars Passed per Junction: 51.4
+   Average Waiting Time per Junction: 2.4 seconds
+   Average Queue Length per Junction: 0.2 vehicles
+   Average Speed per Junction: 1.1 m/s
+
+🔗 KEY RELATIONSHIPS:
+   Cars Passed ↔ Waiting Time: +0.643
+     ⚠️  CONCERN: More cars passed = more waiting (congestion)
+   Cars Passed ↔ Queue Length: +0.688
+     ⚠️  CONCERN: More cars passed = longer queues
+   Speed ↔ Waiting Time: +0.475
+     ⚠️  PROBLEM: Higher speed = more waiting (unusual)
+   Waiting Time ↔ Queue Length: +0.981
+     ✅ EXPECTED: Longer waits = longer queues (normal)
+
+🏆 BEST PERFORMING JUNCTIONS:
+   1. 11240066167: 75 cars, 0.0s waiting
+   2. 4719409243: 154 cars, 1.4s waiting
+   3. 344992884: 54 cars, 0.0s waiting
+   4. 30242864: 48 cars, 0.0s waiting
+   5. J_11466476297_1: 121 cars, 2.5s waiting
+
+🚨 WORST PERFORMING JUNCTIONS:
+   1. 30237705: 10 cars, 1.6s waiting
+   2. 30243212: 3 cars, 0.2s waiting
+   3. 8202965605: 2 cars, 0.0s waiting
+   4. 30243213: 3 cars, 0.9s waiting
+   5. C_30243054_9274: 1 cars, 0.0s waiting
+
+📈 PERFORMANCE GAP:
+   Best junctions pass +2278.9% more cars
+   Best junctions have -47.9% less waiting time
+
+💡 SIMPLE RECOMMENDATIONS:
+   🎯 Focus on 6 junctions with high waiting times
+   🎯 Improve 16 junctions with low throughput
+   ⚠️  System shows signs of congestion - consider capacity improvements
+================================================================================
+Junction summary table with capacity metrics saved to: c:\TCS\traffic_signal_control\results\junction_analysis\junction_summary_baseline.csv
+
+=== Junction Summary Table with Capacity Analysis (Baseline) ===
+                                             Junction_ID  Cars_Passed  Practical_Capacity  Hourly_Throughput  Avg_Waiting_Time  Bottleneck_Score  Num_Lanes  Utilization_Pct
+                                             11240066167           75             2079.36             710.53              0.04              1.31          2             34.2
+                                           GS_4719409243          154             6238.08            1458.95              1.38              1.43          6             23.4
+                                             GS_71643550           49             2079.36             464.21              1.67              1.77          2             22.3
+                                             GS_26057304          136             9357.12            1288.42              3.55              2.16          9             13.8
+                                            GS_344992884           54             4158.72             511.58              0.00              1.32          4             12.3
+                joinedS_11466476297_1400448338_559765964          121            10396.80            1146.32              2.45              1.79         10             11.0
+                             joinedS_30242816_3184350777           42             4158.72             397.89              0.75              1.61          4              9.6
+                                             GS_26057131           92            11436.48             871.58              5.16              2.66         11              7.6
+                                             GS_26057125           82            10396.80             776.84              2.71              1.97         10              7.5
+                                             GS_30242864           48             6238.08             454.74              0.01              1.31          6              7.3
+                                             GS_30242817           45             6238.08             426.32              1.92              1.92          6              6.8
+                                               112399403           28             4158.72             265.26              1.05              1.71          4              6.4
+                             joinedS_559765968_559765972           69            10396.80             653.68              2.01              1.88         10              6.3
+                                             GS_26057341           41             6238.08             388.42              1.49              1.75          6              6.2
+                    joinedS_30254225_559787230_559787231          128            19753.92            1212.63              8.31              3.53         19              6.1
+                              joinedS_30243053_442540235           72            11436.48             682.11              7.00              3.12         11              6.0
+                                                30247434           65            10396.80             615.79              2.51              1.95         10              5.9
+                            joinedS_3314271774_559026426           79            13515.84             748.42              3.33              2.20         13              5.5
+                   joinedS_26057307_3218700096_559765962          114            19753.92            1080.00              9.36              3.89         19              5.5
+                                             GS_30242758           29             5198.40             274.74              0.64              1.59          5              5.3
+                                             GS_26057342           36             7277.76             341.05              1.82              1.86          7              4.7
+                                             GS_30227495            9             2079.36              85.26              0.59              1.64          2              4.1
+                                                30243251           22             5198.40             208.42              1.76              1.90          5              4.0
+joinedS_1375310919_1382922538_2495598155_26057312_#3more          139            38468.16            1316.84             16.65              5.93         37              3.4
+                                           GS_1282870796           15             4158.72             142.11              2.24              2.06          4              3.4
+                                             GS_30254228           22             7277.76             208.42              2.50              2.14          7              2.9
+                                             GS_30242757           22             7277.76             208.42              0.40              1.54          7              2.9
+                    joinedS_26057389_559026424_559764759           52            17674.56             492.63              4.13              2.44         17              2.8
+                                                30237705           10             4158.72              94.74              1.59              1.90          4              2.3
+                cluster_10763711618_2521199755_301572132            6             3119.04              56.84              0.00              1.47          3              1.8
+                                              8202965605            2             1039.68              18.95              0.00              1.50          1              1.8
+                   joinedS_30254350_559787232_7515360149           17            10396.80             161.05              1.15              1.77         10              1.5
+                                                30243323           13             8317.44             123.16              0.43              1.57          8              1.5
+        cluster_26057388_3314271794_4716376693_559764757            6             6238.08              56.84              0.00              1.48          6              0.9
+                                             GS_30243212            3             4158.72              28.42              0.17              1.54          4              0.7
+                                                30243213            3             5198.40              28.42              0.87              1.73          5              0.5
+                             cluster_30243054_9274870888            1             4158.72               9.47              0.00              1.49          4              0.2
+
+=== Network Summary with Capacity Analysis ===
+Max vehicles in network: 24
+Avg vehicles in network: 16.3
+Total simulation timesteps: 380
+Average network speed: 5.55 m/s
+Total waiting time: 54709.0 s
+
+=== Network Capacity Totals ===
+Total theoretical capacity: 715,200 veh/h
+Total practical capacity: 309,825 veh/h
+Total hourly throughput: 18,009 veh/h
+Overall network utilization: 5.8%
+
+=== Junction Utilization Distribution ===
+Normal utilization (≤70%): 37 junctions
+High utilization (70-85%): 0 junctions
+Critical utilization (>85%): 0 junctions
+
+=== Saving Individual Junction Analysis for Baseline ===
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\112399403_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\112399403_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\11240066167_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\11240066167_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30237705_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30237705_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30243213_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30243213_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30243251_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30243251_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30243323_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30243323_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30247434_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\30247434_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\8202965605_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\8202965605_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_1282870796_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_1282870796_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057125_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057125_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057131_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057131_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057304_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057304_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057341_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057341_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057342_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_26057342_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30227495_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30227495_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242757_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242757_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242758_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242758_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242817_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242817_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242864_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30242864_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30243212_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30243212_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30254228_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_30254228_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_344992884_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_344992884_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_4719409243_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_4719409243_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_71643550_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\GS_71643550_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\cluster_10763711618_2521199755_301572132_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\cluster_10763711618_2521199755_301572132_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\cluster_26057388_3314271794_4716376693_559764757_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\cluster_26057388_3314271794_4716376693_559764757_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\cluster_30243054_9274870888_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\cluster_30243054_9274870888_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_11466476297_1400448338_559765964_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_11466476297_1400448338_559765964_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_1375310919_1382922538_2495598155_26057312_#3more_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_1375310919_1382922538_2495598155_26057312_#3more_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_26057307_3218700096_559765962_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_26057307_3218700096_559765962_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_26057389_559026424_559764759_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_26057389_559026424_559764759_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30242816_3184350777_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30242816_3184350777_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30243053_442540235_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30243053_442540235_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30254225_559787230_559787231_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30254225_559787230_559787231_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30254350_559787232_7515360149_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_30254350_559787232_7515360149_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_3314271774_559026426_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_3314271774_559026426_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_559765968_559765972_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\baseline\joinedS_559765968_559765972_metrics.png
+Individual junction analysis for Baseline completed!
+✓ Baseline analysis completed successfully!
+
+=== Step 2: Setting up DCRNN Inference Environment ===
+Creating SUMO environment...
+✓ SUMO environment created successfully!
+Building graph representation...
+✓ Graph parameters calculated!
+Constructing graph representation...
+✓ Graph representation built with 39 nodes!
+✓ Model arguments prepared!
+Initializing DCRNN models...
+✓ DCRNN models initialized!
+
+=== Validating Trained Models ===
+✓ Found model for 112399403: c:\TCS\traffic_signal_control\models\Barcelona101\112399403_model_dcrnn.pth
+✓ Found model for 11240066167: c:\TCS\traffic_signal_control\models\Barcelona101\11240066167_model_dcrnn.pth
+✓ Found model for 30237705: c:\TCS\traffic_signal_control\models\Barcelona101\30237705_model_dcrnn.pth
+✓ Found model for 30243213: c:\TCS\traffic_signal_control\models\Barcelona101\30243213_model_dcrnn.pth
+✓ Found model for 30243251: c:\TCS\traffic_signal_control\models\Barcelona101\30243251_model_dcrnn.pth
+✓ Found model for 30243323: c:\TCS\traffic_signal_control\models\Barcelona101\30243323_model_dcrnn.pth
+✓ Found model for 30247434: c:\TCS\traffic_signal_control\models\Barcelona101\30247434_model_dcrnn.pth
+✓ Found model for 8202965605: c:\TCS\traffic_signal_control\models\Barcelona101\8202965605_model_dcrnn.pth
+✓ Found model for GS_1282870796: c:\TCS\traffic_signal_control\models\Barcelona101\GS_1282870796_model_dcrnn.pth
+✓ Found model for GS_26057125: c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057125_model_dcrnn.pth
+✓ Found model for GS_26057131: c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057131_model_dcrnn.pth
+✓ Found model for GS_26057304: c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057304_model_dcrnn.pth
+✓ Found model for GS_26057341: c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057341_model_dcrnn.pth
+✓ Found model for GS_26057342: c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057342_model_dcrnn.pth
+✓ Found model for GS_30227495: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30227495_model_dcrnn.pth
+✓ Found model for GS_30242757: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242757_model_dcrnn.pth
+✓ Found model for GS_30242758: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242758_model_dcrnn.pth
+✓ Found model for GS_30242817: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242817_model_dcrnn.pth
+✓ Found model for GS_30242864: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242864_model_dcrnn.pth
+✓ Found model for GS_30243212: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30243212_model_dcrnn.pth
+✓ Found model for GS_30254228: c:\TCS\traffic_signal_control\models\Barcelona101\GS_30254228_model_dcrnn.pth
+✓ Found model for GS_344992884: c:\TCS\traffic_signal_control\models\Barcelona101\GS_344992884_model_dcrnn.pth
+✓ Found model for GS_4719409243: c:\TCS\traffic_signal_control\models\Barcelona101\GS_4719409243_model_dcrnn.pth
+✓ Found model for GS_71643550: c:\TCS\traffic_signal_control\models\Barcelona101\GS_71643550_model_dcrnn.pth
+✓ Found model for cluster_10763711618_2521199755_301572132: c:\TCS\traffic_signal_control\models\Barcelona101\cluster_10763711618_2521199755_301572132_model_dcrnn.pth
+✓ Found model for cluster_26057388_3314271794_4716376693_559764757: c:\TCS\traffic_signal_control\models\Barcelona101\cluster_26057388_3314271794_4716376693_559764757_model_dcrnn.pth
+✓ Found model for cluster_30243054_9274870888: c:\TCS\traffic_signal_control\models\Barcelona101\cluster_30243054_9274870888_model_dcrnn.pth
+✓ Found model for joinedS_11466476297_1400448338_559765964: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_11466476297_1400448338_559765964_model_dcrnn.pth
+✓ Found model for joinedS_1375310919_1382922538_2495598155_26057312_#3more: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_1375310919_1382922538_2495598155_26057312_#3more_model_dcrnn.pth
+✓ Found model for joinedS_26057307_3218700096_559765962: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_26057307_3218700096_559765962_model_dcrnn.pth
+✓ Found model for joinedS_26057389_559026424_559764759: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_26057389_559026424_559764759_model_dcrnn.pth
+✓ Found model for joinedS_30242816_3184350777: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30242816_3184350777_model_dcrnn.pth
+✓ Found model for joinedS_30243053_442540235: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30243053_442540235_model_dcrnn.pth
+✓ Found model for joinedS_30254225_559787230_559787231: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30254225_559787230_559787231_model_dcrnn.pth
+✓ Found model for joinedS_30254350_559787232_7515360149: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30254350_559787232_7515360149_model_dcrnn.pth
+✓ Found model for joinedS_3314271774_559026426: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_3314271774_559026426_model_dcrnn.pth
+✓ Found model for joinedS_559765968_559765972: c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_559765968_559765972_model_dcrnn.pth
+
+✓ All 37 required models found!
+
+=== Loading Trained Models ===
+Loading trained models for inference...
+Loaded model for 112399403 from c:\TCS\traffic_signal_control\models\Barcelona101\112399403_model_dcrnn.pth
+Loaded model for 11240066167 from c:\TCS\traffic_signal_control\models\Barcelona101\11240066167_model_dcrnn.pth
+Loaded model for 30237705 from c:\TCS\traffic_signal_control\models\Barcelona101\30237705_model_dcrnn.pth
+Loaded model for 30243213 from c:\TCS\traffic_signal_control\models\Barcelona101\30243213_model_dcrnn.pth
+Loaded model for 30243251 from c:\TCS\traffic_signal_control\models\Barcelona101\30243251_model_dcrnn.pth
+Loaded model for 30243323 from c:\TCS\traffic_signal_control\models\Barcelona101\30243323_model_dcrnn.pth
+Loaded model for 30247434 from c:\TCS\traffic_signal_control\models\Barcelona101\30247434_model_dcrnn.pth
+Loaded model for 8202965605 from c:\TCS\traffic_signal_control\models\Barcelona101\8202965605_model_dcrnn.pth
+Loaded model for GS_1282870796 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_1282870796_model_dcrnn.pth
+Loaded model for GS_26057125 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057125_model_dcrnn.pth
+Loaded model for GS_26057131 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057131_model_dcrnn.pth
+Loaded model for GS_26057304 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057304_model_dcrnn.pth
+Loaded model for GS_26057341 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057341_model_dcrnn.pth
+Loaded model for GS_26057342 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_26057342_model_dcrnn.pth
+Loaded model for GS_30227495 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30227495_model_dcrnn.pth
+Loaded model for GS_30242757 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242757_model_dcrnn.pth
+Loaded model for GS_30242758 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242758_model_dcrnn.pth
+Loaded model for GS_30242817 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242817_model_dcrnn.pth
+Loaded model for GS_30242864 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30242864_model_dcrnn.pth
+Loaded model for GS_30243212 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30243212_model_dcrnn.pth
+Loaded model for GS_30254228 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_30254228_model_dcrnn.pth
+Loaded model for GS_344992884 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_344992884_model_dcrnn.pth
+Loaded model for GS_4719409243 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_4719409243_model_dcrnn.pth
+Loaded model for GS_71643550 from c:\TCS\traffic_signal_control\models\Barcelona101\GS_71643550_model_dcrnn.pth
+Loaded model for cluster_10763711618_2521199755_301572132 from c:\TCS\traffic_signal_control\models\Barcelona101\cluster_10763711618_2521199755_301572132_model_dcrnn.pth
+Loaded model for cluster_26057388_3314271794_4716376693_559764757 from c:\TCS\traffic_signal_control\models\Barcelona101\cluster_26057388_3314271794_4716376693_559764757_model_dcrnn.pth
+Loaded model for cluster_30243054_9274870888 from c:\TCS\traffic_signal_control\models\Barcelona101\cluster_30243054_9274870888_model_dcrnn.pth
+Loaded model for joinedS_11466476297_1400448338_559765964 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_11466476297_1400448338_559765964_model_dcrnn.pth
+Loaded model for joinedS_1375310919_1382922538_2495598155_26057312_#3more from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_1375310919_1382922538_2495598155_26057312_#3more_model_dcrnn.pth
+Loaded model for joinedS_26057307_3218700096_559765962 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_26057307_3218700096_559765962_model_dcrnn.pth
+Loaded model for joinedS_26057389_559026424_559764759 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_26057389_559026424_559764759_model_dcrnn.pth
+Loaded model for joinedS_30242816_3184350777 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30242816_3184350777_model_dcrnn.pth
+Loaded model for joinedS_30243053_442540235 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30243053_442540235_model_dcrnn.pth
+Loaded model for joinedS_30254225_559787230_559787231 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30254225_559787230_559787231_model_dcrnn.pth
+Loaded model for joinedS_30254350_559787232_7515360149 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_30254350_559787232_7515360149_model_dcrnn.pth
+Loaded model for joinedS_3314271774_559026426 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_3314271774_559026426_model_dcrnn.pth
+Loaded model for joinedS_559765968_559765972 from c:\TCS\traffic_signal_control\models\Barcelona101\joinedS_559765968_559765972_model_dcrnn.pth
+✓ DCRNN models loaded successfully!
+
+=== Step 3: Starting DCRNN Inference with Junction Analysis ===
+Starting DCRNN evaluation...
+
+=== Starting DCRNN Inference with Junction Analysis for 1 episodes ===
+Action selection: Stochastic (sampling) - same as training
+Initialized mapping for 37 junctions
+Junction 112399403: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction 11240066167: 2 lanes, Theoretical: 4800 veh/h, Practical: 2079 veh/h
+Junction 30237705: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction 30243213: 5 lanes, Theoretical: 12000 veh/h, Practical: 5198 veh/h
+Junction 30243251: 5 lanes, Theoretical: 12000 veh/h, Practical: 5198 veh/h
+Junction 30243323: 8 lanes, Theoretical: 19200 veh/h, Practical: 8317 veh/h
+Junction 30247434: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction 8202965605: 1 lanes, Theoretical: 2400 veh/h, Practical: 1040 veh/h
+Junction GS_1282870796: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction GS_26057125: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction GS_26057131: 11 lanes, Theoretical: 26400 veh/h, Practical: 11436 veh/h
+Junction GS_26057304: 9 lanes, Theoretical: 21600 veh/h, Practical: 9357 veh/h
+Junction GS_26057341: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_26057342: 7 lanes, Theoretical: 16800 veh/h, Practical: 7278 veh/h
+Junction GS_30227495: 2 lanes, Theoretical: 4800 veh/h, Practical: 2079 veh/h
+Junction GS_30242757: 7 lanes, Theoretical: 16800 veh/h, Practical: 7278 veh/h
+Junction GS_30242758: 5 lanes, Theoretical: 12000 veh/h, Practical: 5198 veh/h
+Junction GS_30242817: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_30242864: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_30243212: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction GS_30254228: 7 lanes, Theoretical: 16800 veh/h, Practical: 7278 veh/h
+Junction GS_344992884: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction GS_4719409243: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction GS_71643550: 2 lanes, Theoretical: 4800 veh/h, Practical: 2079 veh/h
+Junction cluster_10763711618_2521199755_301572132: 3 lanes, Theoretical: 7200 veh/h, Practical: 3119 veh/h
+Junction cluster_26057388_3314271794_4716376693_559764757: 6 lanes, Theoretical: 14400 veh/h, Practical: 6238 veh/h
+Junction cluster_30243054_9274870888: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction joinedS_11466476297_1400448338_559765964: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction joinedS_1375310919_1382922538_2495598155_26057312_#3more: 37 lanes, Theoretical: 88800 veh/h, Practical: 38468 veh/h
+Junction joinedS_26057307_3218700096_559765962: 19 lanes, Theoretical: 45600 veh/h, Practical: 19754 veh/h
+Junction joinedS_26057389_559026424_559764759: 17 lanes, Theoretical: 40800 veh/h, Practical: 17675 veh/h
+Junction joinedS_30242816_3184350777: 4 lanes, Theoretical: 9600 veh/h, Practical: 4159 veh/h
+Junction joinedS_30243053_442540235: 11 lanes, Theoretical: 26400 veh/h, Practical: 11436 veh/h
+Junction joinedS_30254225_559787230_559787231: 19 lanes, Theoretical: 45600 veh/h, Practical: 19754 veh/h
+Junction joinedS_30254350_559787232_7515360149: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+Junction joinedS_3314271774_559026426: 13 lanes, Theoretical: 31200 veh/h, Practical: 13516 veh/h
+Junction joinedS_559765968_559765972: 10 lanes, Theoretical: 24000 veh/h, Practical: 10397 veh/h
+DCRNN Episode 1/1
+DCRNN Episode 1 finished after 380 timesteps, Total reward: -549.21
+
+=== DCRNN Results Summary ===
+Episodes evaluated: 1
+Average episode length: 380.00 ± 0.00
+Agent 112399403: Mean reward = -1.15 ± 0.00
+Agent 11240066167: Mean reward = -0.08 ± 0.00
+Agent 30237705: Mean reward = -0.62 ± 0.00
+Agent 30243213: Mean reward = 0.00 ± 0.00
+Agent 30243251: Mean reward = -0.42 ± 0.00
+Agent 30243323: Mean reward = -0.81 ± 0.00
+Agent 30247434: Mean reward = -2.33 ± 0.00
+Agent 8202965605: Mean reward = 0.00 ± 0.00
+Agent GS_1282870796: Mean reward = -11.18 ± 0.00
+Agent GS_26057125: Mean reward = -5.47 ± 0.00
+Agent GS_26057131: Mean reward = -13.06 ± 0.00
+Agent GS_26057304: Mean reward = -2.31 ± 0.00
+Agent GS_26057341: Mean reward = -2.76 ± 0.00
+Agent GS_26057342: Mean reward = -1.25 ± 0.00
+Agent GS_30227495: Mean reward = -0.02 ± 0.00
+Agent GS_30242757: Mean reward = -3.20 ± 0.00
+Agent GS_30242758: Mean reward = -0.64 ± 0.00
+Agent GS_30242817: Mean reward = -1.36 ± 0.00
+Agent GS_30242864: Mean reward = -0.07 ± 0.00
+Agent GS_30243212: Mean reward = -0.28 ± 0.00
+Agent GS_30254228: Mean reward = -33.47 ± 0.00
+Agent GS_344992884: Mean reward = -0.10 ± 0.00
+Agent GS_4719409243: Mean reward = -1.26 ± 0.00
+Agent GS_71643550: Mean reward = -1.74 ± 0.00
+Agent cluster_10763711618_2521199755_301572132: Mean reward = 0.00 ± 0.00
+Agent cluster_26057388_3314271794_4716376693_559764757: Mean reward = 0.00 ± 0.00
+Agent cluster_30243054_9274870888: Mean reward = 0.00 ± 0.00
+Agent joinedS_11466476297_1400448338_559765964: Mean reward = -44.79 ± 0.00
+Agent joinedS_1375310919_1382922538_2495598155_26057312_#3more: Mean reward = -225.48 ± 0.00
+Agent joinedS_26057307_3218700096_559765962: Mean reward = -63.27 ± 0.00
+Agent joinedS_26057389_559026424_559764759: Mean reward = -13.44 ± 0.00
+Agent joinedS_30242816_3184350777: Mean reward = -1.03 ± 0.00
+Agent joinedS_30243053_442540235: Mean reward = -9.47 ± 0.00
+Agent joinedS_30254225_559787230_559787231: Mean reward = -40.38 ± 0.00
+Agent joinedS_30254350_559787232_7515360149: Mean reward = -16.10 ± 0.00
+Agent joinedS_3314271774_559026426: Mean reward = -28.41 ± 0.00
+Agent joinedS_559765968_559765972: Mean reward = -20.47 ± 0.00
+Total system reward: -546.38
+Average total episode reward: -549.21 ± 0.00
+DCRNN results saved to: c:\TCS\traffic_signal_control\results\inference_result_dcrnn_junction_conn1_ep1.csv
+Junction analysis visualization with capacity metrics saved to: c:\TCS\traffic_signal_control\results\junction_analysis\junction_analysis_dcrnn.png
+Detailed bottleneck analysis saved to: c:\TCS\traffic_signal_control\results\junction_analysis\bottleneck_analysis_dcrnn.png
+Performance summary saved to: c:\TCS\traffic_signal_control\results\junction_analysis\performance_summary_dcrnn.png
+Detailed capacity analysis saved to: c:\TCS\traffic_signal_control\results\junction_analysis\capacity_analysis_dcrnn.png
+
+================================================================================
+                       NETWORK CAPACITY ANALYSIS SUMMARY                        
+================================================================================
+
+=== Capacity Utilization Statistics ===
+Average practical utilization: 6.7%
+Maximum practical utilization: 36.0%
+Standard deviation: 7.0%
+
+=== Junction Distribution by Utilization Level ===
+Normal operation (<70%): 37 junctions (100.0%)
+High utilization (70-85%): 0 junctions (0.0%)
+Critical utilization (>85%): 0 junctions (0.0%)
+
+=== Efficiency Statistics ===
+Average throughput per lane: 70 veh/h/lane
+Maximum throughput per lane: 374 veh/h/lane
+Minimum throughput per lane: 2 veh/h/lane
+
+=== Network Capacity Summary ===
+Total theoretical capacity: 715,200 veh/h
+Total practical capacity: 309,825 veh/h
+Total network throughput: 18,451 veh/h
+Overall network utilization: 6.0%
+✅ Network capacity is adequate
+================================================================================
+
+=== Creating Simple Relationship Visualizations for DCRNN ===
+Simple relationship visualization saved to: c:\TCS\traffic_signal_control\results\junction_analysis\simple_relationships_dcrnn.png
+
+================================================================================
+                           SIMPLE INSIGHTS FOR DCRNN                            
+================================================================================
+
+📊 BASIC STATISTICS:
+   Total Junctions Analyzed: 37
+   Average Cars Passed per Junction: 51.9
+   Average Waiting Time per Junction: 2.1 seconds
+   Average Queue Length per Junction: 0.1 vehicles
+   Average Speed per Junction: 1.1 m/s
+
+🔗 KEY RELATIONSHIPS:
+   Cars Passed ↔ Waiting Time: +0.510
+     ⚠️  CONCERN: More cars passed = more waiting (congestion)
+   Cars Passed ↔ Queue Length: +0.599
+     ⚠️  CONCERN: More cars passed = longer queues
+   Speed ↔ Waiting Time: +0.169
+     ➡️  NEUTRAL: No clear relationship
+   Waiting Time ↔ Queue Length: +0.969
+     ✅ EXPECTED: Longer waits = longer queues (normal)
+
+🏆 BEST PERFORMING JUNCTIONS:
+   1. 4719409243: 149 cars, 0.2s waiting
+   2. 26057304: 125 cars, 0.3s waiting
+   3. 11240066167: 78 cars, 0.0s waiting
+   4. J_11466476297_1: 136 cars, 0.8s waiting
+   5. 344992884: 54 cars, 0.0s waiting
+
+🚨 WORST PERFORMING JUNCTIONS:
+   1. J_30254350_5597: 18 cars, 4.5s waiting
+   2. 30243212: 3 cars, 0.0s waiting
+   3. 8202965605: 2 cars, 0.0s waiting
+   4. 30243213: 1 cars, 0.0s waiting
+   5. C_30243054_9274: 1 cars, 0.0s waiting
+
+📈 PERFORMANCE GAP:
+   Best junctions pass +2068.0% more cars
+   Best junctions have +68.9% less waiting time
+
+💡 SIMPLE RECOMMENDATIONS:
+   🎯 Focus on 6 junctions with high waiting times
+   🎯 Improve 17 junctions with low throughput
+   ⚠️  System shows signs of congestion - consider capacity improvements
+================================================================================
+Junction summary table with capacity metrics saved to: c:\TCS\traffic_signal_control\results\junction_analysis\junction_summary_dcrnn.csv
+
+=== Junction Summary Table with Capacity Analysis (DCRNN) ===
+                                             Junction_ID  Cars_Passed  Practical_Capacity  Hourly_Throughput  Avg_Waiting_Time  Bottleneck_Score  Num_Lanes  Utilization_Pct
+                                             11240066167           78             2079.36              748.8              0.00              1.28          2             36.0
+                                           GS_4719409243          149             6238.08             1430.4              0.22              1.06          6             22.9
+                                             GS_71643550           44             2079.36              422.4              0.57              1.46          2             20.3
+                                             GS_26057304          125             9357.12             1200.0              0.34              1.14          9             12.8
+                joinedS_11466476297_1400448338_559765964          136            10396.80             1305.6              0.83              1.32         10             12.6
+                                            GS_344992884           54             4158.72              518.4              0.00              1.31          4             12.5
+                             joinedS_30242816_3184350777           40             4158.72              384.0              0.22              1.47          4              9.2
+                                             GS_26057125           85            10396.80              816.0              0.73              1.37         10              7.8
+                                             GS_30242864           50             6238.08              480.0              0.00              1.34          6              7.7
+                                             GS_26057131           91            11436.48              873.6              3.48              2.20         11              7.6
+                    joinedS_30254225_559787230_559787231          149            19753.92             1430.4              8.96              3.66         19              7.2
+                             joinedS_559765968_559765972           73            10396.80              700.8              1.02              1.55         10              6.7
+                                             GS_30242817           43             6238.08              412.8              0.22              1.46          6              6.6
+                            joinedS_3314271774_559026426           92            13515.84              883.2              4.90              2.61         13              6.5
+                                             GS_26057341           41             6238.08              393.6              0.14              1.36          6              6.3
+                                                30247434           67            10396.80              643.2              0.81              1.47         10              6.2
+                              joinedS_30243053_442540235           72            11436.48              691.2              2.67              1.99         11              6.0
+                                               112399403           26             4158.72              249.6              0.17              1.47          4              6.0
+                                             GS_30242758           30             5198.40              288.0              0.15              1.47          5              5.5
+                   joinedS_26057307_3218700096_559765962           97            19753.92              931.2              8.53              3.65         19              4.7
+                                             GS_26057342           32             7277.76              307.2              0.29              1.44          7              4.2
+                                             GS_30227495            9             2079.36               86.4              0.00              1.48          2              4.2
+joinedS_1375310919_1382922538_2495598155_26057312_#3more          151            38468.16             1449.6             33.98             10.37         37              3.8
+                                                30243251           20             5198.40              192.0              0.05              1.43          5              3.7
+                                           GS_1282870796           14             4158.72              134.4              0.37              1.58          4              3.2
+                    joinedS_26057389_559026424_559764759           56            17674.56              537.6              1.99              1.87         17              3.0
+                                             GS_30242757           23             7277.76              220.8              0.23              1.50          7              3.0
+                                             GS_30254228           19             7277.76              182.4              1.63              1.91          7              2.5
+                                              8202965605            2             1039.68               19.2              0.00              1.50          1              1.8
+                                                30237705            8             4158.72               76.8              0.11              1.50          4              1.8
+                cluster_10763711618_2521199755_301572132            6             3119.04               57.6              0.00              1.47          3              1.8
+                   joinedS_30254350_559787232_7515360149           18            10396.80              172.8              4.47              2.66         10              1.7
+                                                30243323           11             8317.44              105.6              0.09              1.48          8              1.3
+        cluster_26057388_3314271794_4716376693_559764757            6             6238.08               57.6              0.00              1.47          6              0.9
+                                             GS_30243212            3             4158.72               28.8              0.00              1.49          4              0.7
+                             cluster_30243054_9274870888            1             4158.72                9.6              0.00              1.49          4              0.2
+                                                30243213            1             5198.40                9.6              0.00              1.50          5              0.2
+
+=== Network Summary with Capacity Analysis ===
+Max vehicles in network: 21
+Avg vehicles in network: 14.8
+Total simulation timesteps: 375
+Average network speed: 6.30 m/s
+Total waiting time: 55684.0 s
+
+=== Network Capacity Totals ===
+Total theoretical capacity: 715,200 veh/h
+Total practical capacity: 309,825 veh/h
+Total hourly throughput: 18,451 veh/h
+Overall network utilization: 6.0%
+
+=== Junction Utilization Distribution ===
+Normal utilization (≤70%): 37 junctions
+High utilization (70-85%): 0 junctions
+Critical utilization (>85%): 0 junctions
+
+=== Saving Individual Junction Analysis for DCRNN ===
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\112399403_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\112399403_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\11240066167_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\11240066167_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30237705_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30237705_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30243213_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30243213_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30243251_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30243251_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30243323_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30243323_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30247434_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\30247434_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\8202965605_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\8202965605_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_1282870796_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_1282870796_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057125_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057125_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057131_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057131_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057304_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057304_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057341_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057341_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057342_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_26057342_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30227495_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30227495_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242757_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242757_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242758_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242758_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242817_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242817_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242864_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30242864_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30243212_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30243212_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30254228_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_30254228_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_344992884_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_344992884_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_4719409243_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_4719409243_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_71643550_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\GS_71643550_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\cluster_10763711618_2521199755_301572132_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\cluster_10763711618_2521199755_301572132_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\cluster_26057388_3314271794_4716376693_559764757_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\cluster_26057388_3314271794_4716376693_559764757_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\cluster_30243054_9274870888_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\cluster_30243054_9274870888_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_11466476297_1400448338_559765964_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_11466476297_1400448338_559765964_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_1375310919_1382922538_2495598155_26057312_#3more_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_1375310919_1382922538_2495598155_26057312_#3more_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_26057307_3218700096_559765962_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_26057307_3218700096_559765962_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_26057389_559026424_559764759_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_26057389_559026424_559764759_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30242816_3184350777_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30242816_3184350777_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30243053_442540235_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30243053_442540235_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30254225_559787230_559787231_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30254225_559787230_559787231_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30254350_559787232_7515360149_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_30254350_559787232_7515360149_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_3314271774_559026426_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_3314271774_559026426_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_559765968_559765972_metrics.csv, c:\TCS\traffic_signal_control\results\junction_analysis\individual\dcrnn\joinedS_559765968_559765972_metrics.png
+Individual junction analysis for DCRNN completed!
+✓ DCRNN evaluation completed!
+
+=== DCRNN Inference Completed Successfully ===
+
+====================================================================================================
+                             GENERATING COMPREHENSIVE JUNCTION ANALYSIS                             
+====================================================================================================
+
+====================================================================================================
+                              COMPREHENSIVE JUNCTION-LEVEL COMPARISON                               
+====================================================================================================
+
+=== Network-Wide Comparison ===
+Maximum cars in network - Baseline: 24, DCRNN: 21
+Average cars in network - Baseline: 16.3, DCRNN: 14.8
+Average network speed - Baseline: 5.55 m/s, DCRNN: 6.30 m/s
+Total waiting time - Baseline: 54709.0 s, DCRNN: 55684.0 s
+Speed improvement: +13.5%
+Waiting time improvement: -1.8%
+
+=== Junction-Level Comparison ===
+Junction comparison saved to: c:\TCS\traffic_signal_control\results\junction_analysis\junction_comparison.csv
+
+=== Junction Comparison Summary ===
+                                             Junction_ID  Baseline_Throughput  DCRNN_Throughput  Throughput_Improvement_%  Baseline_Waiting  DCRNN_Waiting  Waiting_Improvement_%  Baseline_Queue  DCRNN_Queue  Queue_Improvement_%  Baseline_Bottleneck_Score  DCRNN_Bottleneck_Score
+                            joinedS_3314271774_559026426                   79                92                     16.46              3.33           4.90                 -47.37            0.25         0.34               -39.06                       2.20                    2.61
+                    joinedS_30254225_559787230_559787231                  128               149                     16.41              8.31           8.96                  -7.83            0.67         0.58                12.63                       3.53                    3.66
+                joinedS_11466476297_1400448338_559765964                  121               136                     12.40              2.45           0.83                  66.08            0.13         0.12                 8.80                       1.79                    1.32
+joinedS_1375310919_1382922538_2495598155_26057312_#3more                  139               151                      8.63             16.65          33.98                -104.11            1.32         1.45               -10.45                       5.93                   10.37
+                    joinedS_26057389_559026424_559764759                   52                56                      7.69              4.13           1.99                  51.76            0.23         0.18                24.85                       2.44                    1.87
+                   joinedS_30254350_559787232_7515360149                   17                18                      5.88              1.15           4.47                -288.57            0.07         0.23              -244.53                       1.77                    2.66
+                             joinedS_559765968_559765972                   69                73                      5.80              2.01           1.02                  49.15            0.27         0.14                48.83                       1.88                    1.55
+                                             GS_30242757                   22                23                      4.55              0.40           0.23                  42.62            0.03         0.04               -28.97                       1.54                    1.50
+                                             GS_30242864                   48                50                      4.17              0.01           0.00                 100.00            0.00         0.00               100.00                       1.31                    1.34
+                                             11240066167                   75                78                      4.00              0.04           0.00                 100.00            0.01         0.00               100.00                       1.31                    1.28
+                                             GS_26057125                   82                85                      3.66              2.71           0.73                  73.28            0.22         0.10                51.80                       1.97                    1.37
+                                             GS_30242758                   29                30                      3.45              0.64           0.15                  76.97            0.05         0.02                57.33                       1.59                    1.47
+                                                30247434                   65                67                      3.08              2.51           0.81                  67.60            0.20         0.07                62.17                       1.95                    1.47
+                              joinedS_30243053_442540235                   72                72                      0.00              7.00           2.67                  61.85            0.36         0.21                41.26                       3.12                    1.99
+                                             GS_26057341                   41                41                      0.00              1.49           0.14                  90.80            0.12         0.03                72.36                       1.75                    1.36
+                                             GS_30227495                    9                 9                      0.00              0.59           0.00                 100.00            0.02         0.00               100.00                       1.64                    1.48
+                                              8202965605                    2                 2                      0.00              0.00           0.00                   0.00            0.00         0.00                 0.00                       1.50                    1.50
+                                             GS_30243212                    3                 3                      0.00              0.17           0.00                  98.44            0.02         0.00                87.33                       1.54                    1.49
+                                            GS_344992884                   54                54                      0.00              0.00           0.00                   0.00            0.00         0.00                 0.00                       1.32                    1.31
+                cluster_10763711618_2521199755_301572132                    6                 6                      0.00              0.00           0.00                   0.00            0.00         0.00                 0.00                       1.47                    1.47
+        cluster_26057388_3314271794_4716376693_559764757                    6                 6                      0.00              0.00           0.00                 100.00            0.01         0.00               100.00                       1.48                    1.47
+                             cluster_30243054_9274870888                    1                 1                      0.00              0.00           0.00                   0.00            0.00         0.00                 0.00                       1.49                    1.49
+                                             GS_26057131                   92                91                     -1.09              5.16           3.48                  32.43            0.39         0.30                23.32                       2.66                    2.20
+                                           GS_4719409243                  154               149                     -3.25              1.38           0.22                  83.92            0.15         0.06                58.38                       1.43                    1.06
+                                             GS_30242817                   45                43                     -4.44              1.92           0.22                  88.60            0.17         0.05                73.08                       1.92                    1.46
+                             joinedS_30242816_3184350777                   42                40                     -4.76              0.75           0.22                  71.17            0.06         0.03                44.73                       1.61                    1.47
+                                           GS_1282870796                   15                14                     -6.67              2.24           0.37                  83.49            0.13         0.06                54.50                       2.06                    1.58
+                                               112399403                   28                26                     -7.14              1.05           0.17                  83.52            0.09         0.03                69.29                       1.71                    1.47
+                                             GS_26057304                  136               125                     -8.09              3.55           0.34                  90.47            0.44         0.07                82.91                       2.16                    1.14
+                                                30243251                   22                20                     -9.09              1.76           0.05                  97.42            0.12         0.01                88.99                       1.90                    1.43
+                                             GS_71643550                   49                44                    -10.20              1.67           0.57                  65.93            0.11         0.05                49.33                       1.77                    1.46
+                                             GS_26057342                   36                32                    -11.11              1.82           0.29                  84.02            0.12         0.04                65.50                       1.86                    1.44
+                                             GS_30254228                   22                19                    -13.64              2.50           1.63                  34.72            0.21         0.14                32.44                       2.14                    1.91
+                   joinedS_26057307_3218700096_559765962                  114                97                    -14.91              9.36           8.53                   8.88            0.77         0.71                 8.35                       3.89                    3.65
+                                                30243323                   13                11                    -15.38              0.43           0.09                  79.48            0.04         0.02                62.00                       1.57                    1.48
+                                                30237705                   10                 8                    -20.00              1.59           0.11                  93.10            0.08         0.01                82.53                       1.90                    1.50
+                                                30243213                    3                 1                    -66.67              0.87           0.00                 100.00            0.05         0.00               100.00                       1.73                    1.50
+
+=== Top 5 Most Improved Junctions (by throughput) ===
+Junction joinedS_3314271774_559026426: +16.5% throughput, -47.4% waiting time
+Junction joinedS_30254225_559787230_559787231: +16.4% throughput, -7.8% waiting time
+Junction joinedS_11466476297_1400448338_559765964: +12.4% throughput, +66.1% waiting time
+Junction joinedS_1375310919_1382922538_2495598155_26057312_#3more: +8.6% throughput, -104.1% waiting time
+Junction joinedS_26057389_559026424_559764759: +7.7% throughput, +51.8% waiting time
+
+=== Top 5 Biggest Bottlenecks (DCRNN) ===
+Junction joinedS_1375310919_1382922538_2495598155_26057312_#3more: Score 10.37, 151 cars passed
+Junction joinedS_30254225_559787230_559787231: Score 3.66, 149 cars passed
+Junction joinedS_26057307_3218700096_559765962: Score 3.65, 97 cars passed
+Junction joinedS_30254350_559787232_7515360149: Score 2.66, 18 cars passed
+Junction joinedS_3314271774_559026426: Score 2.61, 92 cars passed
+Comparison visualization saved to: c:\TCS\traffic_signal_control\results\junction_analysis\junction_comparison_visualization.png
+Improvement summary saved to: c:\TCS\traffic_signal_control\results\junction_analysis\improvement_summary.png
+
+=== COMPREHENSIVE ANALYSIS ===
+
+=== CSV Analysis for Baseline ===
+CSV file: c:\TCS\traffic_signal_control\results\baseline_result_static_junction_conn0_ep1.csv
+Number of timesteps: 382
+Available columns: ['step', 'system_total_stopped', 'system_total_waiting_time', 'system_mean_waiting_time', 'system_mean_speed', '112399403_stopped', '112399403_accumulated_waiting_time', '112399403_average_speed', '11240066167_stopped', '11240066167_accumulated_waiting_time', '11240066167_average_speed', '30237705_stopped', '30237705_accumulated_waiting_time', '30237705_average_speed', '30243213_stopped', '30243213_accumulated_waiting_time', '30243213_average_speed', '30243251_stopped', '30243251_accumulated_waiting_time', '30243251_average_speed', '30243323_stopped', '30243323_accumulated_waiting_time', '30243323_average_speed', '30247434_stopped', '30247434_accumulated_waiting_time', '30247434_average_speed', '8202965605_stopped', '8202965605_accumulated_waiting_time', '8202965605_average_speed', 'GS_1282870796_stopped', 'GS_1282870796_accumulated_waiting_time', 'GS_1282870796_average_speed', 'GS_26057125_stopped', 'GS_26057125_accumulated_waiting_time', 'GS_26057125_average_speed', 'GS_26057131_stopped', 'GS_26057131_accumulated_waiting_time', 'GS_26057131_average_speed', 'GS_26057304_stopped', 'GS_26057304_accumulated_waiting_time', 'GS_26057304_average_speed', 'GS_26057341_stopped', 'GS_26057341_accumulated_waiting_time', 'GS_26057341_average_speed', 'GS_26057342_stopped', 'GS_26057342_accumulated_waiting_time', 'GS_26057342_average_speed', 'GS_30227495_stopped', 'GS_30227495_accumulated_waiting_time', 'GS_30227495_average_speed', 'GS_30242757_stopped', 'GS_30242757_accumulated_waiting_time', 'GS_30242757_average_speed', 'GS_30242758_stopped', 'GS_30242758_accumulated_waiting_time', 'GS_30242758_average_speed', 'GS_30242817_stopped', 'GS_30242817_accumulated_waiting_time', 'GS_30242817_average_speed', 'GS_30242864_stopped', 'GS_30242864_accumulated_waiting_time', 'GS_30242864_average_speed', 'GS_30243212_stopped', 'GS_30243212_accumulated_waiting_time', 'GS_30243212_average_speed', 'GS_30254228_stopped', 'GS_30254228_accumulated_waiting_time', 'GS_30254228_average_speed', 'GS_344992884_stopped', 'GS_344992884_accumulated_waiting_time', 'GS_344992884_average_speed', 'GS_4719409243_stopped', 'GS_4719409243_accumulated_waiting_time', 'GS_4719409243_average_speed', 'GS_71643550_stopped', 'GS_71643550_accumulated_waiting_time', 'GS_71643550_average_speed', 'cluster_10763711618_2521199755_301572132_stopped', 'cluster_10763711618_2521199755_301572132_accumulated_waiting_time', 'cluster_10763711618_2521199755_301572132_average_speed', 'cluster_26057388_3314271794_4716376693_559764757_stopped', 'cluster_26057388_3314271794_4716376693_559764757_accumulated_waiting_time', 'cluster_26057388_3314271794_4716376693_559764757_average_speed', 'cluster_30243054_9274870888_stopped', 'cluster_30243054_9274870888_accumulated_waiting_time', 'cluster_30243054_9274870888_average_speed', 'joinedS_11466476297_1400448338_559765964_stopped', 'joinedS_11466476297_1400448338_559765964_accumulated_waiting_time', 'joinedS_11466476297_1400448338_559765964_average_speed', 'joinedS_1375310919_1382922538_2495598155_26057312_#3more_stopped', 'joinedS_1375310919_1382922538_2495598155_26057312_#3more_accumulated_waiting_time', 'joinedS_1375310919_1382922538_2495598155_26057312_#3more_average_speed', 'joinedS_26057307_3218700096_559765962_stopped', 'joinedS_26057307_3218700096_559765962_accumulated_waiting_time', 'joinedS_26057307_3218700096_559765962_average_speed', 'joinedS_26057389_559026424_559764759_stopped', 'joinedS_26057389_559026424_559764759_accumulated_waiting_time', 'joinedS_26057389_559026424_559764759_average_speed', 'joinedS_30242816_3184350777_stopped', 'joinedS_30242816_3184350777_accumulated_waiting_time', 'joinedS_30242816_3184350777_average_speed', 'joinedS_30243053_442540235_stopped', 'joinedS_30243053_442540235_accumulated_waiting_time', 'joinedS_30243053_442540235_average_speed', 'joinedS_30254225_559787230_559787231_stopped', 'joinedS_30254225_559787230_559787231_accumulated_waiting_time', 'joinedS_30254225_559787230_559787231_average_speed', 'joinedS_30254350_559787232_7515360149_stopped', 'joinedS_30254350_559787232_7515360149_accumulated_waiting_time', 'joinedS_30254350_559787232_7515360149_average_speed', 'joinedS_3314271774_559026426_stopped', 'joinedS_3314271774_559026426_accumulated_waiting_time', 'joinedS_3314271774_559026426_average_speed', 'joinedS_559765968_559765972_stopped', 'joinedS_559765968_559765972_accumulated_waiting_time', 'joinedS_559765968_559765972_average_speed', 'agents_total_stopped', 'agents_total_accumulated_waiting_time']
+
+=== Baseline Traffic Metrics ===
+avg_speed: 5.52
+min_speed: 0.00
+max_speed: 13.17
+avg_waiting_time: 8.52
+max_waiting_time: 28.12
+avg_stopped_cars: 7.04
+max_stopped_cars: 19.00
+total_waiting_time: 143.22
+avg_queue_length: 6.84
+max_queue_length: 19.00
+total_accumulated_waiting: 136.71
+congestion_ratio: 0.00
+throughput_efficiency: 0.12
+
+=== CSV Analysis for DCRNN ===
+CSV file: c:\TCS\traffic_signal_control\results\inference_result_dcrnn_junction_conn1_ep1.csv
+Number of timesteps: 382
+Available columns: ['step', 'system_total_stopped', 'system_total_waiting_time', 'system_mean_waiting_time', 'system_mean_speed', '112399403_stopped', '112399403_accumulated_waiting_time', '112399403_average_speed', '11240066167_stopped', '11240066167_accumulated_waiting_time', '11240066167_average_speed', '30237705_stopped', '30237705_accumulated_waiting_time', '30237705_average_speed', '30243213_stopped', '30243213_accumulated_waiting_time', '30243213_average_speed', '30243251_stopped', '30243251_accumulated_waiting_time', '30243251_average_speed', '30243323_stopped', '30243323_accumulated_waiting_time', '30243323_average_speed', '30247434_stopped', '30247434_accumulated_waiting_time', '30247434_average_speed', '8202965605_stopped', '8202965605_accumulated_waiting_time', '8202965605_average_speed', 'GS_1282870796_stopped', 'GS_1282870796_accumulated_waiting_time', 'GS_1282870796_average_speed', 'GS_26057125_stopped', 'GS_26057125_accumulated_waiting_time', 'GS_26057125_average_speed', 'GS_26057131_stopped', 'GS_26057131_accumulated_waiting_time', 'GS_26057131_average_speed', 'GS_26057304_stopped', 'GS_26057304_accumulated_waiting_time', 'GS_26057304_average_speed', 'GS_26057341_stopped', 'GS_26057341_accumulated_waiting_time', 'GS_26057341_average_speed', 'GS_26057342_stopped', 'GS_26057342_accumulated_waiting_time', 'GS_26057342_average_speed', 'GS_30227495_stopped', 'GS_30227495_accumulated_waiting_time', 'GS_30227495_average_speed', 'GS_30242757_stopped', 'GS_30242757_accumulated_waiting_time', 'GS_30242757_average_speed', 'GS_30242758_stopped', 'GS_30242758_accumulated_waiting_time', 'GS_30242758_average_speed', 'GS_30242817_stopped', 'GS_30242817_accumulated_waiting_time', 'GS_30242817_average_speed', 'GS_30242864_stopped', 'GS_30242864_accumulated_waiting_time', 'GS_30242864_average_speed', 'GS_30243212_stopped', 'GS_30243212_accumulated_waiting_time', 'GS_30243212_average_speed', 'GS_30254228_stopped', 'GS_30254228_accumulated_waiting_time', 'GS_30254228_average_speed', 'GS_344992884_stopped', 'GS_344992884_accumulated_waiting_time', 'GS_344992884_average_speed', 'GS_4719409243_stopped', 'GS_4719409243_accumulated_waiting_time', 'GS_4719409243_average_speed', 'GS_71643550_stopped', 'GS_71643550_accumulated_waiting_time', 'GS_71643550_average_speed', 'cluster_10763711618_2521199755_301572132_stopped', 'cluster_10763711618_2521199755_301572132_accumulated_waiting_time', 'cluster_10763711618_2521199755_301572132_average_speed', 'cluster_26057388_3314271794_4716376693_559764757_stopped', 'cluster_26057388_3314271794_4716376693_559764757_accumulated_waiting_time', 'cluster_26057388_3314271794_4716376693_559764757_average_speed', 'cluster_30243054_9274870888_stopped', 'cluster_30243054_9274870888_accumulated_waiting_time', 'cluster_30243054_9274870888_average_speed', 'joinedS_11466476297_1400448338_559765964_stopped', 'joinedS_11466476297_1400448338_559765964_accumulated_waiting_time', 'joinedS_11466476297_1400448338_559765964_average_speed', 'joinedS_1375310919_1382922538_2495598155_26057312_#3more_stopped', 'joinedS_1375310919_1382922538_2495598155_26057312_#3more_accumulated_waiting_time', 'joinedS_1375310919_1382922538_2495598155_26057312_#3more_average_speed', 'joinedS_26057307_3218700096_559765962_stopped', 'joinedS_26057307_3218700096_559765962_accumulated_waiting_time', 'joinedS_26057307_3218700096_559765962_average_speed', 'joinedS_26057389_559026424_559764759_stopped', 'joinedS_26057389_559026424_559764759_accumulated_waiting_time', 'joinedS_26057389_559026424_559764759_average_speed', 'joinedS_30242816_3184350777_stopped', 'joinedS_30242816_3184350777_accumulated_waiting_time', 'joinedS_30242816_3184350777_average_speed', 'joinedS_30243053_442540235_stopped', 'joinedS_30243053_442540235_accumulated_waiting_time', 'joinedS_30243053_442540235_average_speed', 'joinedS_30254225_559787230_559787231_stopped', 'joinedS_30254225_559787230_559787231_accumulated_waiting_time', 'joinedS_30254225_559787230_559787231_average_speed', 'joinedS_30254350_559787232_7515360149_stopped', 'joinedS_30254350_559787232_7515360149_accumulated_waiting_time', 'joinedS_30254350_559787232_7515360149_average_speed', 'joinedS_3314271774_559026426_stopped', 'joinedS_3314271774_559026426_accumulated_waiting_time', 'joinedS_3314271774_559026426_average_speed', 'joinedS_559765968_559765972_stopped', 'joinedS_559765968_559765972_accumulated_waiting_time', 'joinedS_559765968_559765972_average_speed', 'agents_total_stopped', 'agents_total_accumulated_waiting_time']
+
+=== DCRNN Traffic Metrics ===
+avg_speed: 6.25
+min_speed: 0.00
+max_speed: 13.17
+avg_waiting_time: 9.37
+max_waiting_time: 39.95
+avg_stopped_cars: 5.04
+max_stopped_cars: 13.00
+total_waiting_time: 145.77
+avg_queue_length: 5.01
+max_queue_length: 13.00
+total_accumulated_waiting: 150.49
+congestion_ratio: 0.03
+throughput_efficiency: 0.11
+
+=== Baseline Runtime Metrics ===
+runtime_num_vehicles: 16.26
+runtime_avg_speed: 5.55
+runtime_avg_waiting_time: 8.57
+runtime_queue_length: 7.30
+runtime_congestion_ratio: 0.46
+runtime_stopped_vehicles: 7.08
+
+=== DCRNN Runtime Metrics ===
+runtime_num_vehicles: 14.83
+runtime_avg_speed: 6.30
+runtime_avg_waiting_time: 9.54
+runtime_queue_length: 5.37
+runtime_congestion_ratio: 0.37
+runtime_stopped_vehicles: 5.13
+
+================================================================================
+                      COMPREHENSIVE PERFORMANCE COMPARISON                      
+================================================================================
+Metric                    Baseline        DCRNN           Improvement     Status    
+-------------------------------------------------------------------------------------
+Average Speed             5.52            6.25            +13.3%          ✓         
+Average Waiting Time      8.52            9.37            -9.9%           ✗         
+Average Queue Length      6.84            5.01            +26.7%          ✓         
+Average Stopped Cars      7.04            5.04            +28.4%          ✓         
+Total Waiting Time        143.22          145.77          -1.8%           ✗         
+Congestion Ratio          N/A             N/A             N/A             N/A       
+Throughput Efficiency     0.12            0.11            -9.0%           ✗         
+Maximum Waiting Time      28.12           39.95           -42.1%          ✗         
+Peak Stopped Cars         19.00           13.00           +31.6%          ✓         
+
+                           RUNTIME METRICS COMPARISON                           
+--------------------------------------------------------------------------------
+Average Vehicles in Network 16.26           14.83           +8.8%           ✓         
+Runtime Average Speed     5.55            6.30            +13.5%          ✓         
+Runtime Average Waiting Time 8.57            9.54            -11.4%          ✗         
+Runtime Queue Length      7.30            5.37            +26.5%          ✓         
+Runtime Congestion Ratio  0.46            0.37            +19.6%          ✓         
+Runtime Stopped Vehicles  7.08            5.13            +27.5%          ✓         
+-------------------------------------------------------------------------------------
+Legend: ✓ = Improved, ✗ = Degraded, ~ = Similar, + = Better, - = Worse
+
+Overall Performance: 4/8 metrics improved
+Average improvement in improved metrics: 25.0%
+
+=== FINAL SUMMARY ===
+Baseline (Static Control):
+  Average Reward: -556.08
+  Average Episode Length: 380.00
+
+DCRNN (Trained Models):
+  Average Reward: -549.21
+  Average Episode Length: 380.00
+
+Reward Improvement: +1.2%
+
+====================================================================================================
+                                      RESULTS FILES GENERATED                                       
+====================================================================================================
+Results directory: c:\TCS\traffic_signal_control\results\junction_analysis
+Baseline visualization: junction_analysis_baseline.png
+Baseline summary: junction_summary_baseline.csv
+Baseline individual analysis: individual/baseline/
+DCRNN visualization: junction_analysis_dcrnn.png
+DCRNN summary: junction_summary_dcrnn.csv
+DCRNN individual analysis: individual/dcrnn/
+Comparison table: junction_comparison.csv
+Comparison visualization: junction_comparison_visualization.png
+Comprehensive performance comparison: displayed in console output
+
+All visualizations and data tables have been saved to: c:\TCS\traffic_signal_control\results\junction_analysis
+Comprehensive traffic metrics analysis: displayed in console output
+Complete terminal output log: comprehensive_analysis_log_20250716_012039.txt
+Individual junction analysis (CSV + PNG per junction) saved to:
+  - Baseline: c:\TCS\traffic_signal_control\results\junction_analysis/individual/baseline/
+  - DCRNN: c:\TCS\traffic_signal_control\results\junction_analysis/individual/dcrnn/
+SUMO environment closed successfully.
+
+====================================================================================================
+                                 JUNCTION ANALYSIS SCRIPT COMPLETED                                 
+====================================================================================================
+Random seed used: 42
+✓ Baseline analysis completed
+✓ Baseline comprehensive metrics analysis completed
+✓ DCRNN analysis completed
+✓ DCRNN comprehensive metrics analysis completed
+✓ Comprehensive performance comparison completed
+✓ Terminal output export completed
+Check the results directory for all generated files and visualizations.
+Check the console output above for detailed traffic metrics analysis.
+All terminal output has been saved to the log file for future reference.
+
+Session completed: 2025-07-16 01:30:52
+Complete analysis log saved to: c:\TCS\traffic_signal_control\results\junction_analysis\comprehensive_analysis_log_20250716_012039.txt

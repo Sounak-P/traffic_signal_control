@@ -1,0 +1,281 @@
+=== COMPREHENSIVE TRANSFORMER TRAFFIC ANALYSIS SESSION ===
+Session started: 2025-07-16 11:19:51
+Output log file: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\comprehensive_transformer_analysis_log_20250716_111951.txt
+Random seed: 42
+Note: All terminal output is being saved to the log file above
+================================================================================
+Starting junction analysis with 1 episodes...
+
+=== Step 1: Running Baseline Analysis ===
+
+=== Running Baseline (Static Control) with Junction Analysis ===
+Episodes: 1
+Initialized mapping for 16 junctions
+Junction A0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Baseline Episode 1/1
+Baseline Episode 1 finished: 580 timesteps, Total reward: -1075.61
+
+=== Baseline Results Summary ===
+Average reward: -1075.61 ± 0.00
+Average episode length: 580.00 ± 0.00
+Results saved to: c:\TCS\traffic_signal_control\results\baseline_result_static_transformer_junction_conn0_ep1.csv
+Junction analysis visualization with capacity metrics saved to: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\junction_analysis_baseline.png
+Junction summary table with capacity metrics saved to: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\junction_summary_baseline.csv
+
+=== Saving Individual Junction Analysis for Baseline ===
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\A3_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\B3_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\C3_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\baseline\D3_metrics.png
+Individual junction analysis for Baseline completed!
+✓ Baseline analysis completed successfully!
+
+=== Step 2: Setting up Transformer Inference Environment ===
+Building graph representation...
+Initializing Transformer models...
+
+=== Validating Trained Models ===
+✓ Found model for A0: c:\TCS\traffic_signal_control\models\transformer\A0_model_v2.pth
+✓ Found model for A1: c:\TCS\traffic_signal_control\models\transformer\A1_model_v2.pth
+✓ Found model for A2: c:\TCS\traffic_signal_control\models\transformer\A2_model_v2.pth
+✓ Found model for A3: c:\TCS\traffic_signal_control\models\transformer\A3_model_v2.pth
+✓ Found model for B0: c:\TCS\traffic_signal_control\models\transformer\B0_model_v2.pth
+✓ Found model for B1: c:\TCS\traffic_signal_control\models\transformer\B1_model_v2.pth
+✓ Found model for B2: c:\TCS\traffic_signal_control\models\transformer\B2_model_v2.pth
+✓ Found model for B3: c:\TCS\traffic_signal_control\models\transformer\B3_model_v2.pth
+✓ Found model for C0: c:\TCS\traffic_signal_control\models\transformer\C0_model_v2.pth
+✓ Found model for C1: c:\TCS\traffic_signal_control\models\transformer\C1_model_v2.pth
+✓ Found model for C2: c:\TCS\traffic_signal_control\models\transformer\C2_model_v2.pth
+✓ Found model for C3: c:\TCS\traffic_signal_control\models\transformer\C3_model_v2.pth
+✓ Found model for D0: c:\TCS\traffic_signal_control\models\transformer\D0_model_v2.pth
+✓ Found model for D1: c:\TCS\traffic_signal_control\models\transformer\D1_model_v2.pth
+✓ Found model for D2: c:\TCS\traffic_signal_control\models\transformer\D2_model_v2.pth
+✓ Found model for D3: c:\TCS\traffic_signal_control\models\transformer\D3_model_v2.pth
+
+✓ All 16 required models found!
+
+=== Loading Trained Models ===
+✓ Loaded model for A0
+✓ Loaded model for A1
+✓ Loaded model for A2
+✓ Loaded model for A3
+✓ Loaded model for B0
+✓ Loaded model for B1
+✓ Loaded model for B2
+✓ Loaded model for B3
+✓ Loaded model for C0
+✓ Loaded model for C1
+✓ Loaded model for C2
+✓ Loaded model for C3
+✓ Loaded model for D0
+✓ Loaded model for D1
+✓ Loaded model for D2
+✓ Loaded model for D3
+
+=== Step 3: Starting Transformer Inference with Junction Analysis ===
+
+=== Starting Transformer Inference with Junction Analysis for 1 episodes ===
+Action selection: Stochastic (sampling) - same as training
+Initialized mapping for 16 junctions
+Junction A0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Transformer Episode 1/1
+Transformer Episode 1 finished after 580 timesteps, Total reward: -1608.39
+
+=== Transformer Results Summary ===
+Episodes evaluated: 1
+Average episode length: 580.00 ± 0.00
+Agent A0: Mean reward = -124.27 ± 0.00
+Agent A1: Mean reward = -83.58 ± 0.00
+Agent A2: Mean reward = -99.74 ± 0.00
+Agent A3: Mean reward = -112.87 ± 0.00
+Agent B0: Mean reward = -103.98 ± 0.00
+Agent B1: Mean reward = -68.43 ± 0.00
+Agent B2: Mean reward = -66.38 ± 0.00
+Agent B3: Mean reward = -81.24 ± 0.00
+Agent C0: Mean reward = -79.07 ± 0.00
+Agent C1: Mean reward = -113.40 ± 0.00
+Agent C2: Mean reward = -97.61 ± 0.00
+Agent C3: Mean reward = -129.19 ± 0.00
+Agent D0: Mean reward = -113.14 ± 0.00
+Agent D1: Mean reward = -127.76 ± 0.00
+Agent D2: Mean reward = -97.47 ± 0.00
+Agent D3: Mean reward = -108.24 ± 0.00
+Total system reward: -1606.38
+Average total episode reward: -1608.39 ± 0.00
+Transformer results saved to: c:\TCS\traffic_signal_control\results\inference_result_transformer_junction_conn1_ep1.csv
+Junction analysis visualization with capacity metrics saved to: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\junction_analysis_transformer.png
+Junction summary table with capacity metrics saved to: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\junction_summary_transformer.csv
+
+=== Saving Individual Junction Analysis for Transformer ===
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\A3_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\B3_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\C3_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D0_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D0_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D1_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D1_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D2_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D2_metrics.png
+Saved: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D3_metrics.csv, c:\TCS\traffic_signal_control\results\transformer_junction_analysis\individual\transformer\D3_metrics.png
+Individual junction analysis for Transformer completed!
+
+=== Transformer Inference Completed Successfully ===
+
+================================================================================
+                               EXPERIMENT SUMMARY                               
+================================================================================
+
+Baseline (Static Control):
+  Average Reward: -1075.61
+  Average Episode Length: 580.00
+
+Transformer (Trained Models):
+  Average Reward: -1608.39
+  Average Episode Length: 580.00
+
+Reward Improvement: -49.5%
+
+=== Detailed Traffic Metrics Analysis ===
+
+=== CSV Analysis for Baseline ===
+CSV file: c:\TCS\traffic_signal_control\results\baseline_result_static_transformer_junction_conn0_ep1.csv
+Number of timesteps: 582
+Available columns: ['step', 'system_total_stopped', 'system_total_waiting_time', 'system_mean_waiting_time', 'system_mean_speed', 'A0_stopped', 'A0_accumulated_waiting_time', 'A0_average_speed', 'A1_stopped', 'A1_accumulated_waiting_time', 'A1_average_speed', 'A2_stopped', 'A2_accumulated_waiting_time', 'A2_average_speed', 'A3_stopped', 'A3_accumulated_waiting_time', 'A3_average_speed', 'B0_stopped', 'B0_accumulated_waiting_time', 'B0_average_speed', 'B1_stopped', 'B1_accumulated_waiting_time', 'B1_average_speed', 'B2_stopped', 'B2_accumulated_waiting_time', 'B2_average_speed', 'B3_stopped', 'B3_accumulated_waiting_time', 'B3_average_speed', 'C0_stopped', 'C0_accumulated_waiting_time', 'C0_average_speed', 'C1_stopped', 'C1_accumulated_waiting_time', 'C1_average_speed', 'C2_stopped', 'C2_accumulated_waiting_time', 'C2_average_speed', 'C3_stopped', 'C3_accumulated_waiting_time', 'C3_average_speed', 'D0_stopped', 'D0_accumulated_waiting_time', 'D0_average_speed', 'D1_stopped', 'D1_accumulated_waiting_time', 'D1_average_speed', 'D2_stopped', 'D2_accumulated_waiting_time', 'D2_average_speed', 'D3_stopped', 'D3_accumulated_waiting_time', 'D3_average_speed', 'agents_total_stopped', 'agents_total_accumulated_waiting_time']
+
+=== Baseline Traffic Metrics ===
+avg_speed: 7.38
+min_speed: 0.00
+max_speed: 13.35
+avg_waiting_time: 6.29
+max_waiting_time: 20.06
+avg_stopped_cars: 29.76
+max_stopped_cars: 97.00
+total_waiting_time: 591.24
+avg_queue_length: 29.76
+max_queue_length: 97.00
+total_accumulated_waiting: 666.14
+congestion_ratio: 0.00
+throughput_efficiency: 0.16
+
+=== CSV Analysis for Transformer ===
+CSV file: c:\TCS\traffic_signal_control\results\inference_result_transformer_junction_conn1_ep1.csv
+Number of timesteps: 582
+Available columns: ['step', 'system_total_stopped', 'system_total_waiting_time', 'system_mean_waiting_time', 'system_mean_speed', 'A0_stopped', 'A0_accumulated_waiting_time', 'A0_average_speed', 'A1_stopped', 'A1_accumulated_waiting_time', 'A1_average_speed', 'A2_stopped', 'A2_accumulated_waiting_time', 'A2_average_speed', 'A3_stopped', 'A3_accumulated_waiting_time', 'A3_average_speed', 'B0_stopped', 'B0_accumulated_waiting_time', 'B0_average_speed', 'B1_stopped', 'B1_accumulated_waiting_time', 'B1_average_speed', 'B2_stopped', 'B2_accumulated_waiting_time', 'B2_average_speed', 'B3_stopped', 'B3_accumulated_waiting_time', 'B3_average_speed', 'C0_stopped', 'C0_accumulated_waiting_time', 'C0_average_speed', 'C1_stopped', 'C1_accumulated_waiting_time', 'C1_average_speed', 'C2_stopped', 'C2_accumulated_waiting_time', 'C2_average_speed', 'C3_stopped', 'C3_accumulated_waiting_time', 'C3_average_speed', 'D0_stopped', 'D0_accumulated_waiting_time', 'D0_average_speed', 'D1_stopped', 'D1_accumulated_waiting_time', 'D1_average_speed', 'D2_stopped', 'D2_accumulated_waiting_time', 'D2_average_speed', 'D3_stopped', 'D3_accumulated_waiting_time', 'D3_average_speed', 'agents_total_stopped', 'agents_total_accumulated_waiting_time']
+
+=== Transformer Traffic Metrics ===
+avg_speed: 6.78
+min_speed: 0.00
+max_speed: 13.35
+avg_waiting_time: 11.22
+max_waiting_time: 22.20
+avg_stopped_cars: 39.57
+max_stopped_cars: 127.00
+total_waiting_time: 1224.18
+avg_queue_length: 39.56
+max_queue_length: 127.00
+total_accumulated_waiting: 1480.58
+congestion_ratio: 0.00
+throughput_efficiency: 0.09
+
+=== Baseline Runtime Metrics ===
+runtime_num_vehicles: 92.66
+runtime_avg_speed: 7.40
+runtime_avg_waiting_time: 6.31
+runtime_queue_length: 31.21
+runtime_congestion_ratio: 0.36
+runtime_stopped_vehicles: 29.87
+
+=== Transformer Runtime Metrics ===
+runtime_num_vehicles: 104.30
+runtime_avg_speed: 6.78
+runtime_avg_waiting_time: 11.36
+runtime_queue_length: 41.64
+runtime_congestion_ratio: 0.41
+runtime_stopped_vehicles: 40.05
+
+================================================================================
+                      COMPREHENSIVE PERFORMANCE COMPARISON                      
+================================================================================
+Metric                    Baseline        Transformer     Improvement     Status    
+-------------------------------------------------------------------------------------
+Average Speed             7.38            6.78            -8.2%           ✗         
+Average Waiting Time      6.29            11.22           -78.5%          ✗         
+Average Queue Length      29.76           39.56           -32.9%          ✗         
+Average Stopped Cars      29.76           39.57           -32.9%          ✗         
+Total Waiting Time        591.24          1224.18         -107.1%         ✗         
+Congestion Ratio          N/A             N/A             N/A             N/A       
+Throughput Efficiency     0.16            0.09            -44.0%          ✗         
+Maximum Waiting Time      20.06           22.20           -10.7%          ✗         
+Peak Stopped Cars         97.00           127.00          -30.9%          ✗         
+-------------------------------------------------------------------------------------
+Legend: ✓ = Improved, ✗ = Degraded, ~ = Similar, + = Better, - = Worse
+
+====================================================================================================
+                           TRANSFORMER JUNCTION ANALYSIS SCRIPT COMPLETED                           
+====================================================================================================
+Random seed used: 42
+Results are reproducible using the same seed.
+Baseline results: c:\TCS\traffic_signal_control\results\baseline_result_static_transformer_junction_conn0_ep1.csv
+Baseline visualization: junction_analysis_baseline.png
+Baseline summary: junction_summary_baseline.csv
+Baseline individual analysis: individual/baseline/
+Transformer results: c:\TCS\traffic_signal_control\results\inference_result_transformer_junction_conn1_ep1.csv
+Transformer visualization: junction_analysis_transformer.png
+Transformer summary: junction_summary_transformer.csv
+Transformer individual analysis: individual/transformer/
+
+All visualizations and data tables have been saved to: c:\TCS\traffic_signal_control\results\transformer_junction_analysis
+Comprehensive traffic metrics analysis: displayed in console output
+Complete terminal output log: comprehensive_transformer_analysis_log_20250716_111951.txt
+SUMO environment closed successfully.
+
+Session completed: 2025-07-16 11:26:51
+Complete analysis log saved to: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\comprehensive_transformer_analysis_log_20250716_111951.txt

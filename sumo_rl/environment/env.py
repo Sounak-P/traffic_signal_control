@@ -299,7 +299,7 @@ class SumoEnvironment(gym.Env):
 
         self.vehicles = dict()  # {veh: {veh_lane: acc_lane}}
 
-        return self._compute_observations()
+        return self._compute_observations(), self._compute_info()
 
     @property
     def sim_step(self) -> float:

@@ -264,3 +264,157 @@ class PGMultiAgent:
             model_path = os.path.join(output_dir, f"{agent_name}_model_dcrnn.pth")
             torch.save(model.state_dict(), model_path)
             print(f"Saved model for {agent_name} to {model_path}")
+
+    def load_model(self, model_dir):
+        """
+        Load trained models from directory for inference
+        """
+        print("Loading trained models for inference...")
+        for agent_name in self.models.keys():
+            model_path = os.path.join(model_dir, f"{agent_name}_model_dcrnn.pth")
+            if os.path.exists(model_path):
+                self.models[agent_name].load_state_dict(
+                    torch.load(model_path, map_location=self.device, weights_only=True)
+                )
+                self.models[agent_name].eval()  # Set to evaluation mode
+                print(f"Loaded model for {agent_name} from {model_path}")
+            else:
+                print(f"Warning: Model file not found for {agent_name} at {model_path}")
+
+    def evaluate(self, env, num_episodes=10):
+        """
+        Evaluate the trained models without training (inference)
+        """
+        print(f"\n=== Starting Inference/Evaluation for {num_episodes} episodes ===")
+        
+        # Store original evaluation CSV name
+        base_env = env.unwrapped.env
+        original_csv_name = base_env.out_csv_name
+        # Fix: Remove potential duplicate "_inference" suffix
+        if original_csv_name.endswith("_inference"):
+            inference_csv_name = original_csv_name
+        else:
+            inference_csv_name = original_csv_name + "_inference"
+        base_env.out_csv_name = inference_csv_name
+        
+        # Fix: Initialize with agent names from ts_indx (consistent naming)
+        total_rewards = {agent: [] for agent in self.ts_indx.keys()}
+        episode_lengths = []
+        
+        # Set all models to evaluation mode
+        for model in self.models.values():
+            model.eval()
+            
+        with torch.no_grad():  # No gradient computation during inference
+            for episode in range(num_episodes):
+                print(f"Inference Episode {episode + 1}/{num_episodes}")
+                obs, _ = env.reset()
+                
+                # Reset observation history
+                self.last_k_observations = {ts: [] for ts in self.ts_indx.keys()}
+                self.update(obs)
+                
+                # Fix: Initialize episode rewards with ts_indx keys
+                episode_rewards = {agent: 0.0 for agent in self.ts_indx.keys()}
+                sumo_env = env.aec_env.env.env.env
+                sumo_env.fixed_ts = True  # Start with warmup phase
+                max_lanes = max(len(ts.lanes) for ts in sumo_env.traffic_signals.values())
+                
+                done = False
+                it = 0
+                
+                while not done:
+                    # Warmup phase with default traffic light control
+                    if it < self.k:
+                        obs, _, _, _, _ = env.step(self.no_op)
+                        self.update(obs)
+                        it += 1
+                        continue
+                    
+                    # Switch to RL control after warmup
+                    if it == self.k:
+                        sumo_env.fixed_ts = False
+                        for _, ts in sumo_env.traffic_signals.items():
+                            ts.run_rl_agents()
+                    
+                    it += 1
+                    actions = {}
+                    
+                    # Get actions from trained models
+                    for agent_name in env.agents:
+                        if agent_name in self.ts_indx:  # Ensure agent exists in our model
+                            agent_idx = self.ts_indx[agent_name]
+                            
+                            # Create local graph
+                            agents_features, subgraph_nodes, subgraph_edge_index = self.create_local_graph(
+                                agent_name, max_lanes
+                            )
+                            agents_features = agents_features.unsqueeze(1).to(self.device)
+                            subgraph_nodes = subgraph_nodes.to(self.device)
+                            initial_hidden_state = torch.zeros((self.num_rnn_layers, 1, subgraph_nodes.size(0) * self.hid_dim), device=self.device)
+                            
+                            # Get action from trained model
+                            model = self.models[agent_name]
+                            logits = model(agents_features, initial_hidden_state, agent_idx, subgraph_nodes).squeeze(0)
+                            
+                            # Use argmax for deterministic action (no exploration during inference)
+                            action = torch.argmax(logits).item()
+                            actions[agent_name] = action
+                        else:
+                            # Default action for unknown agents
+                            actions[agent_name] = 0
+                    
+                    # Step environment
+                    observations, rewards, terminations, truncations, infos = env.step(actions)
+                    self.update(observations)
+                    
+                    # Fix: Accumulate rewards only for known agents
+                    for agent_name in env.agents:
+                        if agent_name in episode_rewards:
+                            episode_rewards[agent_name] += float(rewards[agent_name])
+                    
+                    # Check if done
+                    done = all(terminations.values()) or all(truncations.values())
+                
+                # Store episode results
+                episode_lengths.append(it)
+                for agent_name in self.ts_indx.keys():
+                    if agent_name in episode_rewards:
+                        total_rewards[agent_name].append(episode_rewards[agent_name])
+                    else:
+                        total_rewards[agent_name].append(0.0)  # Default if agent not found
+                
+                print(f"Episode {episode + 1} finished after {it} timesteps")
+                # Fix: Only print rewards for known agents
+                episode_rewards_display = {k: v for k, v in episode_rewards.items() if k in self.ts_indx}
+                print(f"Episode rewards: {episode_rewards_display}")
+        
+        # Fix: Calculate and print statistics with proper error handling
+        print(f"\n=== Inference Results Summary ===")
+        print(f"Episodes evaluated: {num_episodes}")
+        print(f"Average episode length: {np.mean(episode_lengths):.2f} ± {np.std(episode_lengths):.2f}")
+        
+        overall_reward = 0.0
+        for agent_name in self.ts_indx.keys():
+            if agent_name in total_rewards and len(total_rewards[agent_name]) > 0:
+                rewards_array = np.array(total_rewards[agent_name])
+                if len(rewards_array) > 0 and not np.isnan(rewards_array).all():
+                    mean_reward = np.mean(rewards_array)
+                    std_reward = np.std(rewards_array) if len(rewards_array) > 1 else 0.0
+                    overall_reward += mean_reward
+                    print(f"Agent {agent_name}: Mean reward = {mean_reward:.2f} ± {std_reward:.2f}")
+                else:
+                    print(f"Agent {agent_name}: No valid rewards collected")
+            else:
+                print(f"Agent {agent_name}: No reward data")
+        
+        print(f"Total system reward: {overall_reward:.2f}")
+        
+        # Save inference results
+        base_env.save_csv(inference_csv_name, num_episodes)
+        print(f"Inference results saved to: {inference_csv_name}")
+        
+        # Restore original CSV name
+        base_env.out_csv_name = original_csv_name
+        
+        return total_rewards, episode_lengths

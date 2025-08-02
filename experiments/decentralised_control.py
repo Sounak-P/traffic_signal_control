@@ -1,7 +1,9 @@
 import os
 import sys
-# Add the project root to sys.path
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+# Get the project root directory
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+sys.path.append(PROJECT_ROOT)
 
 import gymnasium as gym
 import sumo_rl
@@ -13,11 +15,11 @@ from sumo_rl.models.transformer_model import PolicyNetwork
 import torch
 import torch.optim as optim
 
-# Set up the environment
-NET_FILE = '../sumo_rl/nets/RESCO/grid4x4/grid4x4.net.xml'
-ROUTE_FILE = '../sumo_rl/nets/RESCO/grid4x4/grid4x4_1.rou.xml'
-OUTPUT_CSV = '../results/my_result'
-MODEL_DIR = '../models'
+# Use absolute paths
+NET_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'RESCO', 'grid4x4', 'grid4x4.net.xml')
+ROUTE_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'RESCO', 'grid4x4', 'grid4x4_1.rou.xml')
+OUTPUT_CSV = os.path.join(PROJECT_ROOT, 'results', 'my_result_transformer')
+MODEL_DIR = os.path.join(PROJECT_ROOT, 'models', 'transformer')
 DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 train_env = sumo_rl.parallel_env(
@@ -48,8 +50,11 @@ ts_indx, num_nodes, lanes_index, adj_list, incoming_lane_ts, outgoing_lane_ts = 
     construct_graph_representation(traffic_signals)) # adj_list: np.array [|E|, 2]
 action_mask = create_action_mask(num_nodes, max_green_phases, ts_phases)
 
+# Ensure action_mask is a tensor
+if not isinstance(action_mask, torch.Tensor):
+    action_mask = torch.tensor(action_mask, dtype=torch.float32)
 
-G = build_networkx_G(adj_list)  # creates an undirected graph
+G = build_networkx_G(adj_list, directed=False)  # creates an undirected graph
 laplacian_matrix, eigenvals, eigenvecs = get_laplacian_eigenvecs(G)
 edge_index = torch.tensor(adj_list.T, dtype=torch.long, device=DEVICE)  # [2, |E|]
 
@@ -72,10 +77,11 @@ model_args = {
 }
 
 
-#PGMultiAgent = PGMultiAgent(ts_indx, edge_index, num_nodes, k, hops, model_args, DEVICE, model=None)
-#PGMultiAgent.train(train_env, num_episodes=100, model_dir=MODEL_DIR)
+PGMultiAgent = PGMultiAgent(ts_indx, edge_index, num_nodes, k, hops, model_args, DEVICE, models=None)
+PGMultiAgent.train(train_env, num_episodes=1, model_dir=MODEL_DIR)
 
 #continue training block
+'''
 pretrained_models = {}
 for ts in traffic_signals:
     ts_id = ts.id
@@ -84,5 +90,5 @@ for ts in traffic_signals:
     model.load_state_dict(torch.load(model_path))
     pretrained_models[ts_id] = model
 PGMultiAgent = PGMultiAgent(ts_indx, edge_index, num_nodes, k, hops, model_args, DEVICE, models=pretrained_models)
-PGMultiAgent.train(train_env, num_episodes=100, model_dir=MODEL_DIR)
-
+PGMultiAgent.train(train_env, num_episodes=5, model_dir=MODEL_DIR)
+'''

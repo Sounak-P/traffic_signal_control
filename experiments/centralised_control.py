@@ -4,8 +4,9 @@ import sys
 import torch.nn as nn
 import torch.optim as optim
 
-# Add the project root to sys.path
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+# Get the project root directory
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+sys.path.append(PROJECT_ROOT)
 
 from sumo_rl.environment.env import SumoEnvironment
 from sumo_rl.models.util import *
@@ -13,10 +14,10 @@ from sumo_rl.models.dcrnn_model import DCRNNEncoder, TLPhasePredictor, TSModel
 from sumo_rl.agents.pg_single_agent import PGSingleAgent
 
 # Constants
-NET_FILE = '../sumo_rl/nets/RESCO/grid4x4/grid4x4.net.xml'
-ROUTE_FILE = '../sumo_rl/nets/RESCO/grid4x4/grid4x4_1.rou.xml'
-TRAIN_OUTPUT_CSV = '../results/train_result'
-TEST_OUTPUT_CSV = '../results/test_result'
+NET_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'RESCO', 'grid4x4', 'grid4x4.net.xml')
+ROUTE_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'RESCO', 'grid4x4', 'grid4x4_1.rou.xml')
+TRAIN_OUTPUT_CSV = os.path.join(PROJECT_ROOT, 'results', 'train_result')
+TEST_OUTPUT_CSV = os.path.join(PROJECT_ROOT, 'results', 'test_result')
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 NUM_NODES = None
 NUM_VIRTUAL_NODES = 2  # incoming/outgoing nodes
@@ -89,10 +90,10 @@ agent = PGSingleAgent(
 
 # Training loop
 print("Starting training...")
-agent.train(train_env, num_episodes=50)
+agent.train(train_env, num_episodes=2)
 
 # Save the models
-model_path = "../models/dcrnn.pth"
+model_path = os.path.join(PROJECT_ROOT, 'models', 'dcrnn.pth')
 model_dir = os.path.dirname(model_path)
 os.makedirs(model_dir, exist_ok=True)
 

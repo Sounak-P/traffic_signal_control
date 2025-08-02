@@ -41,7 +41,14 @@ class PolicyNetwork(torch.nn.Module):
         self.hidden_features = args["hidden_features"]
         self.output_features = args["output_features"]
         self.dropout = args.get("dropout", 0.0)
-        self.mask = args["action_mask"]
+        
+        # FIX: Use register_buffer instead of direct assignment
+        # Convert to tensor if it's not already
+        action_mask = args["action_mask"]
+        if not isinstance(action_mask, torch.Tensor):
+            action_mask = torch.tensor(action_mask, dtype=torch.float32)
+        # Register mask as a buffer so it gets moved to the correct device with the model
+        self.register_buffer('mask', action_mask)
 
         # Add LSTM for processing temporal features
         self.lstm = torch.nn.LSTM(input_size=self.input_features,

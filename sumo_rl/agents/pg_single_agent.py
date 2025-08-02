@@ -56,7 +56,7 @@ class PGSingleAgent:
     def train(self, env, num_episodes):
         for episode in range(num_episodes):
             # Reset environment and observation buffer
-            obs = env.reset()
+            obs, _ = env.reset()
             env.fixed_ts = True
             self.log_probs = []
             self.rewards = []
@@ -144,7 +144,7 @@ class PGSingleAgent:
             num_episodes (int): Number of episodes to run.
         """
 
-        obs = env.reset()
+        obs, _ = env.reset()
         env.fixed_ts = True
         self.last_k_observations = [obs]
         step_count = 0
@@ -163,7 +163,7 @@ class PGSingleAgent:
                 for _, ts in env.traffic_signals.items():
                     ts.run_rl_agents()  # Activate RL agents
 
-            with torch.no_grad:
+            with torch.no_grad():
                 obs = self.process_observations()
                 obs = obs.unsqueeze(1)  # Shape: (seq_len, 1, num_nodes, input_dim)
                 initial_hidden_state = torch.zeros((1, self.num_nodes * self.hid_dim), device=self.device)

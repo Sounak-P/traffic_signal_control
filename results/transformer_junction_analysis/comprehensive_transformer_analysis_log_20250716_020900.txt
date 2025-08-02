@@ -1,0 +1,30 @@
+=== COMPREHENSIVE TRANSFORMER TRAFFIC ANALYSIS SESSION ===
+Session started: 2025-07-16 02:09:00
+Output log file: c:\TCS\traffic_signal_control\results\transformer_junction_analysis\comprehensive_transformer_analysis_log_20250716_020900.txt
+Random seed: 42
+Note: All terminal output is being saved to the log file above
+================================================================================
+Starting junction analysis with 1 episodes...
+
+=== Step 1: Running Baseline Analysis ===
+
+=== Running Baseline (Static Control) with Junction Analysis ===
+Episodes: 1
+Initialized mapping for 16 junctions
+Junction A0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction A3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction B3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction C3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D0: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D1: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D2: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Junction D3: 12 lanes, Theoretical: 28800 veh/h, Practical: 12476 veh/h
+Baseline Episode 1/1

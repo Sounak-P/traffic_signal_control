@@ -7,10 +7,14 @@ import networkx as nx
 import numpy as np
 import torch
 
-def build_networkx_G(adj_list):
-    G = nx.DiGraph()
-    for u,v in adj_list:
-        G.add_edge(u,v)
+def build_networkx_G(adj_list, directed=True):
+    if directed:
+        G = nx.DiGraph()
+    else:
+        G = nx.Graph()  # Undirected graph
+    
+    for u, v in adj_list:
+        G.add_edge(u, v)
     return G
 
 def get_laplacian_eigenvecs(G):

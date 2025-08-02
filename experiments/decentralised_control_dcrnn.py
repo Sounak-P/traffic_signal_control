@@ -14,12 +14,11 @@ from sumo_rl.models.transformer_model import PolicyNetwork
 
 import torch
 import torch.optim as optim
-
 # Use absolute paths
-NET_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'RESCO', 'grid4x4', 'grid4x4.net.xml')
-ROUTE_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'RESCO', 'grid4x4', 'grid4x4_1.rou.xml')
+NET_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'Barcelona', 'static_mid-area.net.xml')
+ROUTE_FILE = os.path.join(PROJECT_ROOT, 'sumo_rl', 'nets', 'Barcelona', 'mid-area.rou.xml')
 OUTPUT_CSV = os.path.join(PROJECT_ROOT, 'results', 'my_result_dcrnn')
-MODEL_DIR = os.path.join(PROJECT_ROOT, 'models')
+MODEL_DIR = os.path.join(PROJECT_ROOT, 'models','Barcelona101_speed')
 DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 train_env = sumo_rl.parallel_env(
@@ -27,10 +26,10 @@ train_env = sumo_rl.parallel_env(
     route_file=ROUTE_FILE,
     out_csv_name=OUTPUT_CSV,
     use_gui=False,
-    num_seconds=3000,
+    num_seconds=2000,
     begin_time=100,
     fixed_ts=True,
-    reward_fn="weighted_wait_queue"  # r_i,t = queue_i,t + gamma * wait_i,t
+    reward_fn="average-speed"  # r_i,t = queue_i,t + gamma * wait_i,t
 )
 
 # Reset environment and get initial observations
@@ -75,5 +74,35 @@ model_args = {
 }
 
 PGMultiAgent = PGMultiAgent(k, hops, model_args, DEVICE)
-PGMultiAgent.train(train_env, num_episodes=100, model_dir=MODEL_DIR)
 
+# === TRAINING PHASE ===
+print("=== Starting Training Phase ===")
+PGMultiAgent.train(train_env, num_episodes=5, model_dir=MODEL_DIR)
+print("=== Training Phase Completed ===")
+'''
+# === INFERENCE PHASE ===
+print("\n=== Starting Inference Phase ===")
+
+# Create a new environment for inference (to avoid interference with training data)
+inference_env = sumo_rl.parallel_env(
+    net_file=NET_FILE,
+    route_file=ROUTE_FILE,
+    out_csv_name=OUTPUT_CSV + "_inference",
+    use_gui=False,
+    num_seconds=3000,
+    begin_time=100,
+    fixed_ts=True,
+    reward_fn="weighted_wait_queue"
+)
+
+# Load the trained models
+PGMultiAgent.load_model(MODEL_DIR)
+
+# Run inference/evaluation
+inference_results, episode_lengths = PGMultiAgent.evaluate(inference_env, num_episodes=10)
+
+print("\n=== All Phases Completed Successfully ===")
+print(f"Training results saved to: {OUTPUT_CSV}")
+print(f"Inference results saved to: {OUTPUT_CSV}_inference")
+print(f"Models saved to: {MODEL_DIR}")
+'''
